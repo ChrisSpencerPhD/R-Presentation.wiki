@@ -1,3 +1,10 @@
+echo "# R-Presentation" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git remote add origin https://github.com/ChrisSpencerPhD/R-Presentation.git
+git push -u origin master
+
 Welcome to the R-Presentation wiki!
 ---
 title: "Untitled"
